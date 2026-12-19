@@ -6,6 +6,7 @@ Zbiór danych o wybranych wyrokach sądów powszechnych z 2026 r. w sprawach o s
 - **Liczba rekordów:** 30
 - **Stan na:** 19 grudnia 2026 r.
 - **Źródło na stronie:** https://lazer-hudziak.pl/sankcja-kredytu-darmowego-wyroki/
+- **DOI (Zenodo):** [10.5281/zenodo.25408733](https://doi.org/10.5281/zenodo.25408733)
 - **Opracowanie merytoryczne:** zespół adw. Macieja Szuby (Departament Prawa Bankowego i Finansowego)
 
 ## Kolumny
