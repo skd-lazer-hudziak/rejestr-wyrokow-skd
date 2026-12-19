@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Korzystając z danych, podaj źródło."
+title: "Rejestr wyroków w sprawach o sankcję kredytu darmowego (SKD) – 2026"
+type: dataset
+authors:
+  - name: "Lazer & Hudziak Adwokaci i Radcowie Prawni S.K.A."
+  - family-names: "Szuba"
+    given-names: "Maciej"
+    affiliation: "Lazer & Hudziak Adwokaci i Radcowie Prawni S.K.A."
+date-released: 2026-12-19
+version: "2026.12.19"
+license: CC-BY-4.0
+url: "https://lazer-hudziak.pl/sankcja-kredytu-darmowego-wyroki/"
+keywords:
+  - "sankcja kredytu darmowego"
+  - "SKD"
+  - "kredyt konsumencki"
+  - "orzecznictwo"
+  - "Polska"
+abstract: "Wybrane wyroki sądów powszechnych z 2026 r. w sprawach o sankcję kredytu darmowego (art. 45 ustawy o kredycie konsumenckim), publikowane za zgodą klientów: kredytodawca, sąd, sygnatura, data, status prawomocności, rozstrzygnięcie. Nie jest to pełna lista spraw ani statystyka skuteczności."
